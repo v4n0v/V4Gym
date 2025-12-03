@@ -80,12 +80,6 @@ Our app is not intended for children under 13 years of age. We do not knowingly 
 
 We may periodically update this Privacy Policy. We will notify you of any changes by posting the new version of the policy in the app or on our website. The date of the last update is indicated at the beginning of the document.
 
-## 10. Contact Us
-
-If you have any questions or suggestions regarding this Privacy Policy, please contact us:
-
-**Email:** [provide your contact email]
-
 **App:** V4Gym
 
 ---
